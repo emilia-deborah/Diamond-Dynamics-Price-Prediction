@@ -1,0 +1,10 @@
+{
+  "model_name": "Extra Trees",
+  "model_type": "scikit-learn",
+  "rmse_inr": 48549.14739114628,
+  "mae_inr": 24389.167827871886,
+  "r2": 0.982074352863328,
+  "usd_to_inr": 92.88,
+  "test_size": 0.2,
+  "random_state": 42
+}
