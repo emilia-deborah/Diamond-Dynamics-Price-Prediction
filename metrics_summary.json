@@ -1,0 +1,15 @@
+{
+  "dataset_rows_after_cleaning": 53794,
+  "dataset_columns_source": 10,
+  "train_rows": 43035,
+  "test_rows": 10759,
+  "usd_to_inr": 92.88,
+  "best_sklearn_model": "Extra Trees",
+  "best_overall_model": "Extra Trees",
+  "best_overall_model_type": "scikit-learn",
+  "best_overall_rmse_inr": 48549.14739114628,
+  "best_overall_mae_inr": 24389.167827871886,
+  "best_overall_r2": 0.982074352863328,
+  "optimal_cluster_k": 2,
+  "best_sampled_silhouette": 0.3655560612678528
+}
