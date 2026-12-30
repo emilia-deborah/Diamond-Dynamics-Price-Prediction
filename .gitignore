@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter temporary files (keep the final notebook)
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
+
+# Do not ignore generated model artifacts: the assignment requires them to be submitted.
